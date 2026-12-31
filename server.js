@@ -22,7 +22,9 @@ app.post("/ask", async (req, res) => {
     const result = await model.generateContent(question);
     res.json({ answer: result.response.text() });
   } catch (error) {
-    res.status(500).json({ error: "AI request failed" });
+  console.error("GEMINI ERROR:", error);
+  res.status(500).json({ error: error.message });
+  }
   }
 });
 
