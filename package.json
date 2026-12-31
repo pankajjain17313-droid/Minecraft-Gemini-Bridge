@@ -1,14 +1,16 @@
+
 {
   "name": "minecraft-gemini-bridge",
-  "version": "1.0.0",
-  "description": "Gemini AI bridge for Minecraft",
+  "version": "2.0.0",
+  "description": "Minecraft Gemini AI Bridge",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
   },
   "dependencies": {
-    "@google/generative-ai": "^0.24.1",
+    "@google/genai": "^1.0.0",
     "cors": "^2.8.5",
     "express": "^4.21.2"
   }
 }
+
